@@ -74,6 +74,14 @@ ADMIN_PASSWORD_HASH='$2y$12$...'
 
 > **Nota em produção (Linux / Apache / Nginx):** garante que o utilizador do servidor web (ex.: `www-data`) tem permissão de escrita no `portfolio.json` e que o acesso direto HTTP ao ficheiro `.env` está bloqueado.
 
+
+## Pré-visualização
+
+| Portfólio (`index.html`) | Editor (`admin.html`) |
+| :---: | :---: |
+| ![Portfólio](docs/preview-home.png) | ![Editor](docs/preview-admin.png) |
+
+
 ## Licença
 
 Distribuído sob a licença MIT. Consulta o ficheiro `LICENSE` para mais informações.
