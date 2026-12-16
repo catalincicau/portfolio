@@ -25,6 +25,7 @@ Template de portfólio profissional leve e sem dependências externas, alimentad
 └── assets/
     ├── cv/             # Ficheiros PDF estáticos (opcional)
     └── img/            # Fotografia de perfil e imagens de projetos
+```
 
 ## Gerar Palavra-passe de Administração (PHP)
 
@@ -32,3 +33,47 @@ A autenticação não deve usar palavras-passe em texto simples. Gera o *hash* s
 
 ```bash
 php -r "echo password_hash('A_TUA_PASSWORD_AQUI', PASSWORD_DEFAULT), PHP_EOL;"
+```
+
+Se quiseres gerar também uma palavra-passe aleatória antes de criar o *hash*:
+
+```bash
+php -r "\$pwd = bin2hex(random_bytes(16)); echo 'Password: ' . \$pwd . PHP_EOL . 'Hash: ' . password_hash(\$pwd, PASSWORD_DEFAULT) . PHP_EOL;"
+```
+
+Depois, coloca o *hash* resultante no teu ficheiro `.env` (entre aspas simples para evitar que o `$` seja interpretado como variável):
+
+```env
+ADMIN_USER=admin
+ADMIN_PASSWORD_HASH='$2y$12$...'
+```
+
+## Instalação e Utilização
+
+1. **Clonar o repositório:**
+   ```bash
+   git clone https://github.com/catalincicau/portfolio.git
+   cd portfolio
+   ```
+
+2. **Configurar as credenciais de administração:**
+   ```bash
+   cp .env.example .env
+   ```
+   Edita o ficheiro `.env` e define o utilizador e o *hash* da palavra-passe gerada em PHP.
+
+3. **Iniciar um servidor local com PHP:**
+   ```bash
+   php -S localhost:8000
+   ```
+
+4. **Aceder às páginas:**
+   - **Portfólio:** `http://localhost:8000/index.html`
+   - **Currículo (CV):** `http://localhost:8000/cv.html`
+   - **Editor:** `http://localhost:8000/admin.html`
+
+> **Nota em produção (Linux / Apache / Nginx):** garante que o utilizador do servidor web (ex.: `www-data`) tem permissão de escrita no `portfolio.json` e que o acesso direto HTTP ao ficheiro `.env` está bloqueado.
+
+## Licença
+
+Distribuído sob a licença MIT. Consulta o ficheiro `LICENSE` para mais informações.
