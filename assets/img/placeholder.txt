@@ -1,0 +1,6 @@
+Coloca aqui as imagens do portfólio:
+- profile.jpg (foto de perfil, ideal 400x400)
+- projeto1.jpg a projeto4.jpg (imagens dos projetos, ideal 400x250)
+- favicon.ico
+
+Enquanto estes ficheiros não existirem, a página usa placeholders automáticos (placehold.co).
