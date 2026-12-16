@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catalin Cicau — CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-canvas: #eef2f6;
+    --page-bg: #ffffff;
+    --ink: #0f172a;
+    --ink-body: #334155;
+    --muted: #64748b;
+    --accent: #0f766e;
+    --accent-dark: #115e59;
+    --accent-soft: #f0fdfa;
+    --accent-line: #ccfbf1;
+    --line: #e2e8f0;
+    --line-subtle: #f1f5f9;
+    --shadow-page: 0 18px 45px rgba(15, 23, 42, 0.08), 0 2px 8px rgba(15, 23, 42, 0.04);
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: var(--bg-canvas);
+    color: var(--ink);
+    font-size: 10.2pt;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    padding: 32px 16px 84px;
+  }
+
+  .page {
+    max-width: 820px;
+    margin: 0 auto;
+    background: var(--page-bg);
+    border-radius: 14px;
+    box-shadow: var(--shadow-page);
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    overflow: hidden;
+  }
+
+  .top-bar {
+    height: 6px;
+    background: linear-gradient(90deg, var(--accent-dark), var(--accent), #14b8a6);
+  }
+
+  .page-inner {
+    padding: 36px 44px 32px;
+  }
+
+  /* ============================================================
+     Erro
+     ============================================================ */
+  #erro {
+    display: none;
+    background: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+    padding: 14px 16px;
+    border-radius: 10px;
+    margin-bottom: 24px;
+    font-size: 9.5pt;
+  }
+  #erro code {
+    background: rgba(153, 27, 27, 0.08);
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
+
+  /* ============================================================
+     Cabeçalho
+     ============================================================ */
+  header.cv-header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+    border-bottom: 1.5px solid var(--line);
+  }
+
+  .avatar {
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2.5px solid var(--accent);
+    box-shadow: 0 0 0 4px var(--accent-soft);
+    flex-shrink: 0;
+    background: var(--line-subtle);
+  }
+
+  .cabecalho-texto {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .nome-linha {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 16px;
+  }
+
+  h1 {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    font-size: 23pt;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    line-height: 1.15;
+  }
+
+  .disponibilidade {
+    font-size: 8.5pt;
+    font-weight: 600;
+    color: var(--accent-dark);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-line);
+    padding: 2px 10px;
+    border-radius: 999px;
+  }
+
+  .role {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 11.2pt;
+    margin-top: 4px;
+    letter-spacing: -0.01em;
+  }
+
+  .tagline {
+    color: var(--ink-body);
+    font-size: 9.6pt;
+    margin-top: 6px;
+  }
+
+  .contact {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 9pt;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 14px;
+  }
+
+  .contact-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .contact-sep {
+    color: #cbd5e1;
+    user-select: none;
+  }
+
+  .contact a {
+    color: var(--ink-body);
+    text-decoration: none;
+    font-weight: 500;
+    border-bottom: 1px solid transparent;
+    transition: color .15s, border-color .15s;
+  }
+
+  .contact a:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+
+  /* ============================================================
+     Secções
+     ============================================================ */
+  section.cv-section {
+    margin-bottom: 22px;
+  }
+
+  section.cv-section:last-of-type {
+    margin-bottom: 0;
+  }
+
+  h2.sec-title {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    font-size: 9.5pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  h2.sec-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+  }
+
+  .resumo-texto {
+    color: var(--ink-body);
+    font-size: 10pt;
+    line-height: 1.6;
+  }
+  .resumo-texto p + p {
+    margin-top: 8px;
+  }
+
+  /* ============================================================
+     Experiência & Formação
+     ============================================================ */
+  .entry {
+    padding-left: 14px;
+    border-left: 2px solid var(--line);
+    margin-bottom: 15px;
+    transition: border-color .15s;
+  }
+  .entry:hover {
+    border-left-color: var(--accent);
+  }
+  .entry:last-child {
+    margin-bottom: 0;
+  }
+
+  .entry-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .entry-head h3 {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    font-size: 10.6pt;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .period {
+    color: var(--muted);
+    font-size: 8.8pt;
+    font-weight: 600;
+    background: var(--line-subtle);
+    padding: 2px 8px;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+
+  .org-line {
+    color: var(--accent-dark);
+    font-weight: 600;
+    font-size: 9.4pt;
+    margin-top: 2px;
+  }
+
+  .entry p.summary {
+    margin-top: 6px;
+    color: var(--ink-body);
+    font-size: 9.7pt;
+  }
+
+  .entry ul {
+    margin: 6px 0 0 18px;
+    color: var(--ink-body);
+    font-size: 9.5pt;
+  }
+
+  .entry li {
+    margin-bottom: 3px;
+  }
+  .entry li::marker {
+    color: var(--accent);
+  }
+
+  /* ============================================================
+     Certificações
+     ============================================================ */
+  .cert-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+
+  .cert-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding: 7px 12px;
+    background: var(--line-subtle);
+    border-radius: 7px;
+    font-size: 9.5pt;
+  }
+
+  .cert-main {
+    color: var(--ink-body);
+  }
+
+  .cert-main strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .cert-meta {
+    color: var(--muted);
+    font-size: 8.6pt;
+    white-space: nowrap;
+    font-weight: 500;
+  }
+
+  /* ============================================================
+     Competências Técnicas
+     ============================================================ */
+  .skills-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .skill-group {
+    display: grid;
+    grid-template-columns: 195px 1fr;
+    gap: 6px 16px;
+    align-items: start;
+  }
+
+  .skill-group-name {
+    font-size: 9.3pt;
+    font-weight: 700;
+    color: var(--ink);
+    padding-top: 2px;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .tag {
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+    border: 1px solid var(--accent-line);
+    border-radius: 5px;
+    padding: 2px 8px;
+    font-size: 8.6pt;
+    font-weight: 600;
+  }
+
+  /* ============================================================
+     Rodapé & Botão Flutuante
+     ============================================================ */
+  footer.cv-footer {
+    margin-top: 24px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 8.2pt;
+    line-height: 1.45;
+  }
+
+  .btn-print {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 18px;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 9.5pt;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(15, 118, 110, 0.28);
+    transition: background .15s, transform .12s;
+    z-index: 30;
+  }
+
+  .btn-print:hover {
+    background: var(--accent-dark);
+    transform: translateY(-1px);
+  }
+
+  .btn-print:active {
+    transform: translateY(0);
+  }
+
+  /* ============================================================
+     Responsivo
+     ============================================================ */
+  @media (max-width: 680px) {
+    body { padding: 0 0 76px; background: var(--page-bg); }
+    .page { border-radius: 0; box-shadow: none; border: none; }
+    .page-inner { padding: 24px 20px; }
+    header.cv-header { flex-direction: column; align-items: center; text-align: center; }
+    .nome-linha { justify-content: center; }
+    .contact { justify-content: center; }
+    .skill-group { grid-template-columns: 1fr; }
+    .cert-item { flex-direction: column; gap: 2px; }
+  }
+
+  /* ============================================================
+     Impressão / PDF
+     ============================================================ */
+  @media print {
+    * {
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    body {
+      background: #ffffff;
+      padding: 0;
+      font-size: 9.6pt;
+    }
+    .page {
+      max-width: none;
+      border-radius: 0;
+      box-shadow: none;
+      border: none;
+    }
+    .top-bar { height: 4px; }
+    .page-inner { padding: 14px 0 0; }
+    @page { margin: 12mm 14mm; }
+    header.cv-header {
+      align-items: center;
+      padding-bottom: 16px;
+      margin-bottom: 16px;
+      gap: 18px;
+    }
+    .avatar {
+      width: 78px;
+      height: 78px;
+      box-shadow: none;
+    }
+    h1 { font-size: 20pt; }
+    section.cv-section { margin-bottom: 15px; }
+    .entry, .cert-item, .skill-group, header.cv-header {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .entry { margin-bottom: 11px; }
+    .cert-item { background: #f8fafc; padding: 5px 10px; }
+    a { color: inherit; text-decoration: none; }
+    #erro, .no-print { display: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<button type="button" class="btn-print no-print" onclick="window.print()">Imprimir / Guardar PDF</button>
+
+<div class="page">
+  <div class="top-bar"></div>
+  <div class="page-inner">
+
+    <div id="erro">
+      Não foi possível carregar o <code>portfolio.json</code>. Confirme que os ficheiros estão a ser servidos via HTTP (ex.: <code>php -S localhost:8000</code>) e que o <code>portfolio.json</code> existe na mesma diretoria.
+    </div>
+
+    <!-- Cabeçalho -->
+    <header class="cv-header">
+      <img id="cv-avatar" class="avatar" src="" alt="" style="display:none">
+      <div class="cabecalho-texto">
+        <div class="nome-linha">
+          <h1 id="cv-nome"></h1>
+          <span id="cv-disponibilidade" class="disponibilidade" style="display:none"></span>
+        </div>
+        <p class="role" id="cv-role"></p>
+        <p class="tagline" id="cv-tagline" style="display:none"></p>
+        <div class="contact" id="cv-contacto"></div>
+      </div>
+    </header>
+
+    <!-- Resumo -->
+    <section class="cv-section" id="sec-resumo">
+      <h2 class="sec-title">Resumo Profissional</h2>
+      <div class="resumo-texto" id="cv-resumo"></div>
+    </section>
+
+    <!-- Experiência -->
+    <section class="cv-section" id="sec-experiencia">
+      <h2 class="sec-title">Experiência Profissional</h2>
+      <div id="cv-experiencia"></div>
+    </section>
+
+    <!-- Formação -->
+    <section class="cv-section" id="sec-formacao">
+      <h2 class="sec-title">Formação Académica</h2>
+      <div id="cv-formacao"></div>
+    </section>
+
+    <!-- Certificações -->
+    <section class="cv-section" id="sec-certificacoes">
+      <h2 class="sec-title">Certificações</h2>
+      <ul class="cert-list" id="cv-certificacoes"></ul>
+    </section>
+
+    <!-- Competências -->
+    <section class="cv-section" id="sec-competencias">
+      <h2 class="sec-title">Competências Técnicas</h2>
+      <div class="skills-grid" id="cv-competencias"></div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="cv-footer">
+      Autorizo o tratamento dos meus dados pessoais constantes no presente documento para efeitos de processos de recrutamento, nos termos do Regulamento (UE) 2016/679 (RGPD).
+    </footer>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  const $ = (id) => document.getElementById(id);
+
+  function el(tag, texto, classe) {
+    const e = document.createElement(tag);
+    if (texto !== undefined && texto !== null) e.textContent = texto;
+    if (classe) e.className = classe;
+    return e;
+  }
+
+  function appendWithSeparators(container, nodes) {
+    container.textContent = '';
+    nodes.forEach((node, idx) => {
+      if (idx > 0) {
+        container.appendChild(el('span', '·', 'contact-sep'));
+      }
+      container.appendChild(node);
+    });
+  }
+
+  function renderHeader(d) {
+    const hero = d.hero || {};
+    const contact = d.contact || {};
+
+    $('cv-nome').textContent = hero.name || '';
+    $('cv-role').textContent = hero.role || '';
+
+    if (hero.tagline) {
+      const tagEl = $('cv-tagline');
+      tagEl.textContent = hero.tagline;
+      tagEl.style.display = '';
+    }
+
+    if (contact.availability) {
+      const dispEl = $('cv-disponibilidade');
+      dispEl.textContent = contact.availability;
+      dispEl.style.display = '';
+    }
+
+    const img = $('cv-avatar');
+    if (hero.avatar) {
+      img.src = hero.avatar;
+      img.alt = 'Foto de ' + (hero.name || '');
+      img.style.display = '';
+      img.addEventListener('error', () => { img.style.display = 'none'; });
+    }
+
+    const items = [];
+    if (hero.location) {
+      items.push(el('span', hero.location, 'contact-item'));
+    }
+    if (contact.email) {
+      const span = el('span', undefined, 'contact-item');
+      const a = el('a', contact.email);
+      a.href = 'mailto:' + contact.email;
+      span.appendChild(a);
+      items.push(span);
+    }
+    (contact.socials || []).forEach((soc) => {
+      if (!soc || !soc.url) return;
+      const span = el('span', undefined, 'contact-item');
+      const labelPrefix = soc.label ? soc.label + ': ' : '';
+      const cleanUrl = soc.url.replace(/^https?:\/\//, '').replace(/\/$/, '');
+      const a = el('a', labelPrefix + cleanUrl);
+      a.href = soc.url;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      span.appendChild(a);
+      items.push(span);
+    });
+
+    appendWithSeparators($('cv-contacto'), items);
+  }
+
+  function renderResumo(d) {
+    const cont = $('cv-resumo');
+    cont.textContent = '';
+    const paragraphs = (d.about && d.about.paragraphs) || [];
+    paragraphs.filter(Boolean).forEach((p) => {
+      cont.appendChild(el('p', p));
+    });
+    if (!paragraphs.filter(Boolean).length) {
+      $('sec-resumo').style.display = 'none';
+    }
+  }
+
+  function renderExperiencia(d) {
+    const cont = $('cv-experiencia');
+    cont.textContent = '';
+    const list = d.experience || [];
+    if (!list.length) {
+      $('sec-experiencia').style.display = 'none';
+      return;
+    }
+
+    list.forEach((exp) => {
+      const item = el('div', undefined, 'entry');
+      const head = el('div', undefined, 'entry-head');
+      head.appendChild(el('h3', exp.role || ''));
+      if (exp.period) head.appendChild(el('span', exp.period, 'period'));
+      item.appendChild(head);
+
+      const orgText = [exp.organization, exp.location].filter(Boolean).join(' · ');
+      if (orgText) item.appendChild(el('p', orgText, 'org-line'));
+      if (exp.summary) item.appendChild(el('p', exp.summary, 'summary'));
+
+      cont.appendChild(item);
+    });
+  }
+
+  function renderFormacao(d) {
+    const cont = $('cv-formacao');
+    cont.textContent = '';
+    const list = d.education || [];
+    if (!list.length) {
+      $('sec-formacao').style.display = 'none';
+      return;
+    }
+
+    list.forEach((edu) => {
+      const item = el('div', undefined, 'entry');
+      const head = el('div', undefined, 'entry-head');
+      head.appendChild(el('h3', edu.degree || ''));
+      if (edu.period) head.appendChild(el('span', edu.period, 'period'));
+      item.appendChild(head);
+
+      if (edu.institution) item.appendChild(el('p', edu.institution, 'org-line'));
+
+      if (edu.highlights && edu.highlights.length) {
+        const ul = el('ul');
+        edu.highlights.forEach((h) => ul.appendChild(el('li', h)));
+        item.appendChild(ul);
+      }
+
+      cont.appendChild(item);
+    });
+  }
+
+  function renderCertificacoes(d) {
+    const ul = $('cv-certificacoes');
+    ul.textContent = '';
+    const list = d.certifications || [];
+    if (!list.length) {
+      $('sec-certificacoes').style.display = 'none';
+      return;
+    }
+
+    list.forEach((cert) => {
+      const li = el('li', undefined, 'cert-item');
+      const main = el('span', undefined, 'cert-main');
+      main.appendChild(el('strong', cert.name || ''));
+      if (cert.issuer) {
+        main.appendChild(document.createTextNode(' — ' + cert.issuer));
+      }
+      li.appendChild(main);
+
+      const metaParts = [cert.date, cert.credentialId ? 'ID: ' + cert.credentialId : ''].filter(Boolean);
+      if (metaParts.length) {
+        li.appendChild(el('span', metaParts.join(' · '), 'cert-meta'));
+      }
+      ul.appendChild(li);
+    });
+  }
+
+  function renderCompetencias(d) {
+    const cont = $('cv-competencias');
+    cont.textContent = '';
+    const list = d.skills || [];
+    if (!list.length) {
+      $('sec-competencias').style.display = 'none';
+      return;
+    }
+
+    list.forEach((grupo) => {
+      const g = el('div', undefined, 'skill-group');
+      g.appendChild(el('div', grupo.name || '', 'skill-group-name'));
+      const tags = el('div', undefined, 'tags');
+      (grupo.tags || []).forEach((t) => tags.appendChild(el('span', t, 'tag')));
+      g.appendChild(tags);
+      cont.appendChild(g);
+    });
+  }
+
+  fetch('portfolio.json', { cache: 'no-store' })
+    .then((r) => {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
+    .then((d) => {
+      renderHeader(d);
+      renderResumo(d);
+      renderExperiencia(d);
+      renderFormacao(d);
+      renderCertificacoes(d);
+      renderCompetencias(d);
+      if (d.hero && d.hero.name) {
+        document.title = d.hero.name + ' — CV';
+      }
+    })
+    .catch((err) => {
+      $('erro').style.display = 'block';
+      console.error('Erro ao carregar portfolio.json:', err);
+    });
+})();
+</script>
+</body>
+</html>

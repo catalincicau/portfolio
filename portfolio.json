@@ -1,0 +1,173 @@
+{
+    "meta": {
+        "title": "Alex Ferreira | Engenheiro de Software & Sistemas",
+        "description": "Portfólio de demonstração — Engenheiro de Software focado em aplicações web, infraestrutura e automação.",
+        "lang": "pt",
+        "favicon": "assets/img/favicon.ico"
+    },
+    "hero": {
+        "name": "Alex Ferreira",
+        "role": "Engenheiro de Software · Sistemas & Full Stack",
+        "tagline": "Aplicações web fiáveis, automação de processos e infraestruturas simples de manter.",
+        "location": "Lisboa, Portugal",
+        "avatar": "assets/img/profile.jpg",
+        "cvUrl": "assets/cv/cv.pdf",
+        "ctaPrimary": "Ver Projetos",
+        "ctaSecondary": "Contactar"
+    },
+    "about": {
+        "title": "Sobre Mim",
+        "paragraphs": [
+            "Sou Engenheiro de Software com experiência no desenvolvimento de aplicações web, APIs e administração de sistemas Linux e bases de dados relacionais.",
+            "Gosto de soluções pragmáticas, bem documentadas e fáceis de operar no dia a dia, combinando desenvolvimento full stack com automação e boas práticas de segurança."
+        ],
+        "highlights": [
+            {
+                "label": "Formação",
+                "value": "Engenharia Informática"
+            },
+            {
+                "label": "Foco",
+                "value": "Web & Infraestrutura"
+            },
+            {
+                "label": "Abordagem",
+                "value": "Pragmática & Escalável"
+            }
+        ]
+    },
+    "education": [
+        {
+            "degree": "Mestrado em Engenharia Informática",
+            "institution": "Universidade Exemplo — Faculdade de Ciências e Tecnologia",
+            "period": "2021 – 2023",
+            "highlights": [
+                "Arquitetura de Sistemas Distribuídos",
+                "Segurança de Aplicações Web",
+                "Engenharia de Dados"
+            ]
+        },
+        {
+            "degree": "Licenciatura em Engenharia Informática",
+            "institution": "Instituto Politécnico Exemplo",
+            "period": "2018 – 2021",
+            "highlights": [
+                "Programação e Estruturas de Dados",
+                "Redes de Computadores",
+                "Bases de Dados Relacionais"
+            ]
+        }
+    ],
+    "certifications": [
+        {
+            "name": "Fundamentos de Segurança da Informação",
+            "issuer": "Academia Exemplo",
+            "date": "2024-05-10",
+            "credentialId": "EX-2024-00192"
+        },
+        {
+            "name": "Administração de Contentores e Automação",
+            "issuer": "Instituto Técnico Exemplo",
+            "date": "2023-11-20"
+        }
+    ],
+    "skills": [
+        {
+            "name": "Desenvolvimento Web",
+            "tags": [
+                "PHP 8",
+                "JavaScript",
+                "HTML5 / CSS3",
+                "MariaDB / MySQL",
+                "REST APIs"
+            ]
+        },
+        {
+            "name": "Sistemas & Infraestrutura",
+            "tags": [
+                "Linux",
+                "Docker",
+                "Nginx / Apache",
+                "Git",
+                "Monitorização"
+            ]
+        }
+    ],
+    "experience": [
+        {
+            "role": "Engenheiro de Software / Sistemas",
+            "organization": "Empresa Exemplo, Lda.",
+            "period": "03/2023 – Atual",
+            "location": "Lisboa, Portugal",
+            "summary": "Desenvolvimento e manutenção de aplicações web internas, integração de serviços via API e suporte operacional a ambientes Linux e bases de dados."
+        },
+        {
+            "role": "Programador Web Júnior",
+            "organization": "Estúdio Digital Exemplo",
+            "period": "09/2021 – 02/2023",
+            "location": "Porto, Portugal",
+            "summary": "Criação de interfaces responsivas, painéis de gestão e fluxos de publicação de conteúdos para clientes institucionais."
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "title": "Gestor de Tarefas e Equipas",
+            "description": "Aplicação web para organização de sprints, prioridades e histórico de alterações com permissões por perfil e interface responsiva.",
+            "image": "assets/img/projeto1.jpg",
+            "tags": [
+                "PHP 8",
+                "MariaDB",
+                "JavaScript"
+            ],
+            "demoUrl": "https://exemplo.org/demo-tarefas",
+            "repoUrl": "https://github.com/exemplo/gestor-tarefas",
+            "featured": true
+        },
+        {
+            "id": 2,
+            "title": "Portal de Documentação Técnica",
+            "description": "Repositório centralizado de procedimentos operacionais, guias de instalação e notas de versão com pesquisa rápida.",
+            "image": "assets/img/projeto2.jpg",
+            "tags": [
+                "HTML5",
+                "CSS3",
+                "JavaScript",
+                "Docker"
+            ],
+            "demoUrl": "",
+            "repoUrl": "https://github.com/exemplo/docs-portal",
+            "featured": true
+        },
+        {
+            "id": 3,
+            "title": "Monitor de Serviços e Alertas",
+            "description": "Painel leve para acompanhar o estado de endpoints HTTP, tempos de resposta e notificações de disponibilidade.",
+            "image": "assets/img/projeto3.jpg",
+            "tags": [
+                "PHP 8",
+                "MySQL",
+                "Linux"
+            ],
+            "demoUrl": "",
+            "repoUrl": "https://github.com/exemplo/service-monitor",
+            "featured": false
+        }
+    ],
+    "contact": {
+        "email": "contacto@exemplo.pt",
+        "availability": "Disponível para novos projetos e colaborações",
+        "socials": [
+            {
+                "label": "LinkedIn",
+                "url": "https://www.linkedin.com/in/exemplo",
+                "icon": "linkedin"
+            },
+            {
+                "label": "GitHub",
+                "url": "https://github.com/exemplo",
+                "icon": "github"
+            }
+        ]
+    }
+}
