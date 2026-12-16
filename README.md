@@ -77,9 +77,9 @@ ADMIN_PASSWORD_HASH='$2y$12$...'
 
 ## Pré-visualização
 
-| Portfólio (`index.html`) | Editor (`admin.html`) |
+| Portfólio (`index.html`) | Editor (`admin.html`) | Curriculo (`cv.html`) |
 | :---: | :---: |
-| ![Portfólio](docs/preview-home.png) | ![Editor](docs/preview-admin.png) |
+| ![Portfólio](docs/preview-home.png) | ![Editor](docs/preview-admin.png) |![Editor](docs/cv.png) |
 
 
 ## Licença
